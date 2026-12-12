@@ -115,7 +115,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "<skill-dir>\scripts\auto-co
   -Paths "path/to/file1","path/to/file2"
 ```
 
-本机脚本路径为 `d:\project\skills\.trae\skills\auto-git-commit\scripts\auto-commit.ps1`，安装到其他位置时替换 `<skill-dir>`。
+本机脚本路径为 `d:\project\skills\auto-git-commit\scripts\auto-commit.ps1`，安装到其他位置时替换 `<skill-dir>`。
 
 脚本默认提交后推送；只提交不推送时加 `-NoPush`。省略 `-Paths` 会暂存全部改动，只在确认所有改动属于同一个逻辑改动时使用。
 

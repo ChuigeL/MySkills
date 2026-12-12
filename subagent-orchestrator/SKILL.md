@@ -78,7 +78,7 @@ description: 复杂项目、多模块、跨层或可并行任务开始时，主�
 范围：<允许修改的文件/目录；明确不能改哪些>
 输入：<接口、数据结构、已有实现、错误日志、验收标准>
 要求：
-1. 先读取本项目 search-first 技能（本机路径 d:\project\skills\.trae\skills\search-first\SKILL.md）；
+1. 先读取本项目 search-first 技能（本机路径 d:\project\skills\search-first\SKILL.md）；
    路径不存在时用 Skill 工具加载 search-first。
    新开发任务必须在报告中附 Search-First 记录；修 bug、改配置、重命名等不适用场景，明确说明判定原因。
 2. 不要派发新的子 agent。

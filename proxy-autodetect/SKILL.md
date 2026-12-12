@@ -47,7 +47,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "<skill-dir>\scripts\find-pr
 本机当前路径为：
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File "d:\project\skills\.trae\skills\proxy-autodetect\scripts\find-proxy.ps1"
+powershell -NoProfile -ExecutionPolicy Bypass -File "d:\project\skills\proxy-autodetect\scripts\find-proxy.ps1"
 ```
 
 脚本只读，不修改任何配置。它会检查：
